@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Seemly Debnath, Computer Science and Engineering student at Metropolitan University.">
+  <title>Seemly Debnath | CSE Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">SD<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Switch theme">☼</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Seemly<br><span>Debnath</span></h1>
+        <h2>Computer Science &amp; Engineering Student</h2>
+        <p class="intro">I’m a CSE student at Metropolitan University who enjoys learning programming, exploring technology, and building practical projects. I’m currently strengthening my foundations in software development and machine learning.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="btn secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/Seemly181" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/seemly-debnath-0b7018390/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="mailto:seemlydebnath@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-frame">
+          <img src="assets/profile.jpg" alt="Portrait of Seemly Debnath">
+        </div>
+        <div class="photo-note"><span class="dot"></span> Learning • Building • Growing</div>
+        <div class="decor decor-one"></div>
+        <div class="decor decor-two"></div>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Curious mind, <span>growing skills.</span></h2>
+        </div>
+        <div class="about-grid">
+          <p class="about-lead">I’m an undergraduate student in the Computer Science and Engineering department at Metropolitan University, currently in semester 3.3.</p>
+          <div class="about-detail">
+            <p>I enjoy solving programming problems and learning how software is designed and developed. My current programming foundations include C, C++, and Python. Through coursework and projects, I’m exploring web development, databases, and machine learning.</p>
+            <p>My goal is to keep learning, gain hands-on experience, and grow into a capable software development professional.</p>
+          </div>
+        </div>
+        <div class="quick-facts">
+          <div><strong>3.3</strong><span>Current semester</span></div>
+          <div><strong>3</strong><span>Programming languages</span></div>
+          <div><strong>4</strong><span>Featured projects</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I'M LEARNING</p>
+        <h2>Skills &amp; <span>technologies</span></h2>
+        <p class="section-subtitle">A snapshot of the tools and areas I have worked with through learning and projects.</p>
+      </div>
+      <div class="skill-groups">
+        <article class="skill-card">
+          <div class="skill-icon">⌘</div>
+          <h3>Programming</h3>
+          <div class="tags"><span>C</span><span>C++</span><span>Python</span></div>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icon">⌘</div>
+          <h3>Web &amp; Database</h3>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span></div>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icon">⌘</div>
+          <h3>Tools &amp; Concepts</h3>
+          <div class="tags"><span>GitHub</span><span>VS Code</span><span>OOP</span><span>Machine Learning basics</span></div>
+          <p class="small-note">Add or remove skills to match your current experience.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>Projects I've <span>explored</span></h2>
+          <p class="section-subtitle">Coursework and project concepts that reflect what I’m learning. Project status is shown honestly below.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-number">01 / WEB &amp; DATABASE</div>
+            <h3>University Management System</h3>
+            <p>A web-based academic management project intended to organize university-related information and management tasks.</p>
+            <div class="tags"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span></div>
+            <span class="project-status">Course project</span>
+          </article>
+          <article class="project-card">
+            <div class="project-number">02 / FRONT-END</div>
+            <h3>TuitionMate</h3>
+            <p>A responsive tuition management platform concept with a home page, login page, subject browsing, and a clean educational interface.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <span class="project-status">Course project</span>
+          </article>
+          <article class="project-card">
+            <div class="project-number">03 / MACHINE LEARNING</div>
+            <h3>Heart Disease Prediction</h3>
+            <p>A proposed prediction and risk-assessment system that explores using patient health attributes to classify possible heart-disease risk.</p>
+            <div class="tags"><span>Python</span><span>Machine Learning</span></div>
+            <span class="project-status planned">Proposed project</span>
+          </article>
+          <article class="project-card">
+            <div class="project-number">04 / MACHINE LEARNING</div>
+            <h3>House Price Prediction</h3>
+            <p>A learning project that applies linear regression to estimate house prices from house-size data.</p>
+            <div class="tags"><span>Python</span><span>NumPy</span><span>Matplotlib</span><span>Scikit-learn</span></div>
+            <span class="project-status">Learning project</span>
+          </article>
+        </div>
+        <p class="project-footnote">Project descriptions are brief portfolio summaries. Add repository links, screenshots, and exact completion status when available.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading">
+        <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+        <h2>Education</h2>
+      </div>
+      <div class="education-card">
+        <div class="edu-mark">MU</div>
+        <div>
+          <h3>Metropolitan University</h3>
+          <p class="edu-course">Bachelor's studies · Computer Science and Engineering</p>
+          <p class="edu-meta">Current semester: 3.3</p>
+        </div>
+        <span class="edu-current">Currently studying</span>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-wrap">
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Have a project or<br><span>an opportunity?</span></h2>
+          <p class="contact-copy">I’d be happy to connect, learn, and discuss opportunities to grow through technology.</p>
+        </div>
+        <div class="contact-card">
+          <p class="contact-label">EMAIL</p>
+          <a href="mailto:seemlydebnath@gmail.com">seemlydebnath@gmail.com ↗</a>
+          <div class="contact-divider"></div>
+          <p class="contact-label">PROFILES</p>
+          <a href="https://github.com/Seemly181" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/seemly-debnath-0b7018390/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home">SD<span>.</span></a>
+      <p>Designed &amp; built by Seemly Debnath</p>
+      <p>© <span id="year"></span> All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
